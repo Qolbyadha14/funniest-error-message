@@ -7,7 +7,18 @@
 One error message for an everyday human problem, written as a single
 sentence of at most 25 words, with a realistic error code attached.
 
-## Entry
+## Entry (v2 — Round 2)
+
+> ERROR 409: The self-checkout detected a conflict with the unexpected item in the bagging area, which is your bag, your groceries, and your patience.
+
+148 characters, 24 words, one sentence, ASCII. The code is the joke's
+engine: HTTP 409 means "Conflict", so the deadpan prefix is one a real
+system would print, and its meaning is the joke itself — the machine
+declares a conflict with your bag, your groceries, and your patience.
+V1 (ATM, ERROR 51) ranked #1834 of 2962 in Round 1 (47.1%), so v2
+changes subject instead of polishing the same premise.
+
+## Entry (v1 — Round 1)
 
 > ERROR 51: Insufficient funds, the ATM printed your balance on the receipt, folded it twice, and handed it back like a condolence card.
 
