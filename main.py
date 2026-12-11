@@ -1,24 +1,35 @@
-"""Funniest Error Message for Real Life Wins — entry.
+"""Funniest Error Message for Real Life Wins — entry v2.
 
 Writes one error message to /output/entry.txt: a single sentence of
 at most 25 words, with a realistic error code, about an everyday
 human problem. Deterministic, stdlib only, no network, random or clock.
 
 Why this entry: the code is the joke's engine, not decoration —
-ISO 8583 response code 51 literally means "insufficient funds", so
-the deadpan prefix is one a real system would print. The scene is
-concrete and instant (an ATM printing your balance), and the
-punchline lands on the last two words: a condolence card. Field
-research (40 newest public entries) found the field saturated with
-"motivation not found", 47 tabs, snooze alarms, fridges and socks —
-no ATM, no self-checkout, no umbrella; the password angle was already
-taken twice, so the ATM angle was picked instead.
+HTTP 409 means "Conflict", so the deadpan prefix is one a real
+system would print, and its meaning is the joke itself: the
+self-checkout declares a conflict with the unexpected item in the
+bagging area, and that item turns out to be your bag, your
+groceries, and finally your patience. "Unexpected item in the
+bagging area" is the single most recognised self-checkout error
+string, so the joke lands on the first read, and the funniest word
+(patience) comes last. V1 (ATM, ERROR 51) ranked #1834 of 2962 in
+Round 1 (47.1% win rate), so v2 changes subject instead of polishing
+the same premise. The 418 teapot code was rejected: its semantics do
+not map to a checkout, so the joke would be a pun on the code, and
+the kit's own description warns a mere code pun rarely survives.
+ERR_RAIN_404 was rejected too: an invented code fails the realism
+criterion. 409 is a real code whose meaning feeds the joke. Field
+research for v1 (40 newest public entries) found the field saturated
+with "motivation not found", 47 tabs, snooze alarms, fridges and
+socks — no self-checkout entry among them, so the subject was still
+open. Round 2 cutoff is 2026-12-12 07:00 WIB; final 2026-12-13
+07:00 WIB.
 """
 
 import os
 import sys
 
-ENTRY = "ERROR 51: Insufficient funds, the ATM printed your balance on the receipt, folded it twice, and handed it back like a condolence card."
+ENTRY = "ERROR 409: The self-checkout detected a conflict with the unexpected item in the bagging area, which is your bag, your groceries, and your patience."
 
 
 def validate(text):
